@@ -1,5 +1,11 @@
 # dsh-web-search-tavily
 
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/FarFreeFire/dsh-web-search-tavily?label=release)](https://github.com/FarFreeFire/dsh-web-search-tavily/releases)
+[![DSH plugin](https://img.shields.io/badge/DSH-plugin-1f6feb)](https://www.deepseek.com/)
+
+> 😂 还在为 dsh 在“梁文峰”而不是“梁文谷时间”默认调用 DeepSeek 搜索发愁吗？来薅羊毛吧！来把 `web_search` 换成 Tavily，白嫖实时搜索～
+
 A pluggable **Tavily-backed web search provider** for
 [DeepSeek Harness](https://www.deepseek.com/) (DSH).
 
